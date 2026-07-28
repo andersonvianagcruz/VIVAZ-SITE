@@ -1,0 +1,104 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Barra Crocante",
+      "categorias": ["vegano", "sem-gluten"],
+      "descricaoBase": "Barra de cereais prensada a frio, crocante por fora e macia por dentro.",
+      "precoBase": 8.90,
+      "variacoes": [
+        {
+          "sabor": "Morango",
+          "imagem": "imagens/barra-crocante-morango.jpg",
+          "descricao": "Morangos desidratados com toque leve de baunilha.",
+          "ingredientes": ["aveia", "morango desidratado", "mel", "castanha de caju"],
+          "infoNutricional": { "calorias": "180 kcal", "proteinas": "5g", "carboidratos": "22g", "gorduras": "7g" },
+          "selos": ["vegano", "sem gluten"]
+        },
+        {
+          "sabor": "Chocolate 70%",
+          "imagem": "imagens/barra-crocante-chocolate.jpg",
+          "descricao": "Gotas de chocolate amargo com avelãs tostadas.",
+          "ingredientes": ["aveia", "chocolate 70%", "avelã", "mel"],
+          "infoNutricional": { "calorias": "195 kcal", "proteinas": "6g", "carboidratos": "20g", "gorduras": "9g" },
+          "selos": ["vegano", "sem gluten"]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Granola Artesanal",
+      "categorias": ["sem-acucar", "sem-gluten"],
+      "descricaoBase": "Granola tostada lentamente em forno a lenha, sem açúcar refinado.",
+      "precoBase": 24.50,
+      "variacoes": [
+        {
+          "sabor": "Canela e Maçã",
+          "imagem": "imagens/granola-canela-maca.jpg",
+          "descricao": "Maçã desidratada com canela do Ceilão.",
+          "ingredientes": ["aveia", "maçã desidratada", "canela", "óleo de coco"],
+          "infoNutricional": { "calorias": "210 kcal", "proteinas": "5g", "carboidratos": "26g", "gorduras": "10g" },
+          "selos": ["sem açúcar", "sem gluten"]
+        },
+        {
+          "sabor": "Coco Torrado",
+          "imagem": "imagens/granola-coco.jpg",
+          "descricao": "Lascas de coco torradas com castanha-do-pará.",
+          "ingredientes": ["aveia", "coco em lascas", "castanha-do-pará", "óleo de coco"],
+          "infoNutricional": { "calorias": "225 kcal", "proteinas": "6g", "carboidratos": "24g", "gorduras": "12g" },
+          "selos": ["sem açúcar", "sem gluten"]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Trufa Funcional",
+      "categorias": ["vegano", "sem-lactose"],
+      "descricaoBase": "Trufas cruas, sem cozimento, com base de tâmaras.",
+      "precoBase": 12.00,
+      "variacoes": [
+        {
+          "sabor": "Pistache",
+          "imagem": "imagens/trufa-pistache.jpg",
+          "descricao": "Pistache moído com toque de cardamomo.",
+          "ingredientes": ["tâmara", "pistache", "cacau", "cardamomo"],
+          "infoNutricional": { "calorias": "90 kcal", "proteinas": "2g", "carboidratos": "10g", "gorduras": "5g" },
+          "selos": ["vegano", "sem lactose"]
+        },
+        {
+          "sabor": "Café e Cacau",
+          "imagem": "imagens/trufa-cafe-cacau.jpg",
+          "descricao": "Café especial moído na hora com cacau 100%.",
+          "ingredientes": ["tâmara", "cacau", "café", "amêndoa"],
+          "infoNutricional": { "calorias": "85 kcal", "proteinas": "2g", "carboidratos": "9g", "gorduras": "4g" },
+          "selos": ["vegano", "sem lactose"]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Mix de Castanhas",
+      "categorias": ["vegano", "sem-gluten", "sem-lactose"],
+      "descricaoBase": "Seleção de castanhas torradas em ponto, sem óleo adicionado.",
+      "precoBase": 18.90,
+      "variacoes": [
+        {
+          "sabor": "Original Levemente Salgado",
+          "imagem": "imagens/mix-castanhas-original.jpg",
+          "descricao": "Castanha-do-pará, amêndoa e nozes com flor de sal.",
+          "ingredientes": ["castanha-do-pará", "amêndoa", "nozes", "flor de sal"],
+          "infoNutricional": { "calorias": "260 kcal", "proteinas": "8g", "carboidratos": "9g", "gorduras": "22g" },
+          "selos": ["vegano", "sem gluten", "sem lactose"]
+        },
+        {
+          "sabor": "Doce com Especiarias",
+          "imagem": "imagens/mix-castanhas-doce.jpg",
+          "descricao": "Toque de mel e canela sobre as castanhas tostadas.",
+          "ingredientes": ["castanha-do-pará", "amêndoa", "nozes", "mel", "canela"],
+          "infoNutricional": { "calorias": "270 kcal", "proteinas": "7g", "carboidratos": "12g", "gorduras": "21g" },
+          "selos": ["sem gluten", "sem lactose"]
+        }
+      ]
+    }
+  ]
+}
